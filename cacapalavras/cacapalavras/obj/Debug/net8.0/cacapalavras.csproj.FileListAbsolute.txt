@@ -1,0 +1,14 @@
+C:\Users\aluno\Desktop\gabrielolimpio\cacapalavras\cacapalavras\bin\Debug\net8.0\cacapalavras.exe
+C:\Users\aluno\Desktop\gabrielolimpio\cacapalavras\cacapalavras\bin\Debug\net8.0\cacapalavras.deps.json
+C:\Users\aluno\Desktop\gabrielolimpio\cacapalavras\cacapalavras\bin\Debug\net8.0\cacapalavras.runtimeconfig.json
+C:\Users\aluno\Desktop\gabrielolimpio\cacapalavras\cacapalavras\bin\Debug\net8.0\cacapalavras.dll
+C:\Users\aluno\Desktop\gabrielolimpio\cacapalavras\cacapalavras\bin\Debug\net8.0\cacapalavras.pdb
+C:\Users\aluno\Desktop\gabrielolimpio\cacapalavras\cacapalavras\obj\Debug\net8.0\cacapalavras.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aluno\Desktop\gabrielolimpio\cacapalavras\cacapalavras\obj\Debug\net8.0\cacapalavras.AssemblyInfoInputs.cache
+C:\Users\aluno\Desktop\gabrielolimpio\cacapalavras\cacapalavras\obj\Debug\net8.0\cacapalavras.AssemblyInfo.cs
+C:\Users\aluno\Desktop\gabrielolimpio\cacapalavras\cacapalavras\obj\Debug\net8.0\cacapalavras.csproj.CoreCompileInputs.cache
+C:\Users\aluno\Desktop\gabrielolimpio\cacapalavras\cacapalavras\obj\Debug\net8.0\cacapalavras.dll
+C:\Users\aluno\Desktop\gabrielolimpio\cacapalavras\cacapalavras\obj\Debug\net8.0\refint\cacapalavras.dll
+C:\Users\aluno\Desktop\gabrielolimpio\cacapalavras\cacapalavras\obj\Debug\net8.0\cacapalavras.pdb
+C:\Users\aluno\Desktop\gabrielolimpio\cacapalavras\cacapalavras\obj\Debug\net8.0\cacapalavras.genruntimeconfig.cache
+C:\Users\aluno\Desktop\gabrielolimpio\cacapalavras\cacapalavras\obj\Debug\net8.0\ref\cacapalavras.dll
